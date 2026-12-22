@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "gogo_visuals",
+  "version": "1.0.0",
+  "name": "Gogo Visuals",
+  "description": "Clean visual HUD and stretched screen for Fabric 1.21.4",
+  "authors": ["Gogo"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gogo.visuals.GogoVisuals"
+    ]
+  },
+  "mixins": [
+    "gogo_visuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
